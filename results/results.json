@@ -1,0 +1,14 @@
+{
+  "a": 0.25,
+  "b_monopoly": 0.4215,
+  "rev_gap": 0.04904,
+  "tau": 0.01,
+  "cost_analytic_q05": 0.002452,
+  "cost_sim_menu_q05": 0.002445,
+  "rmse_menu_exact_q05": 0.00239,
+  "rmse_post_exact_q05": 0.01192,
+  "rmse_menu_noisy_q05": 0.02983,
+  "rmse_post_noisy_q05": 0.01411,
+  "bias_menu_noisy_q05": 0.02971,
+  "q_cross_noisy": 0.4
+}
